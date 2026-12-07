@@ -133,6 +133,13 @@ p {
 }
 
 @media (max-width: 600px) {
+  :root {
+    /* Lighter tones on small screens so the background doesn't look too dark */
+    --bg-dark: #171c38;
+    --bg-mid: #1a1f4c;
+    --bg-soft: #1e2456;
+  }
+
   .btn-row {
     flex-direction: column;
     align-items: center;
