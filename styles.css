@@ -1,8 +1,8 @@
 :root {
   color-scheme: dark;
-  --bg-dark: #080612;
-  --bg-mid: #0b0f1f;
-  --bg-soft: #09102a;
+  --bg-dark: #0a0c1c;
+  --bg-mid: #0c1028;
+  --bg-soft: #0e1233;
   --accent: #5E38DA;
   --accent-strong: #2B277B;
   --text: #EEF2FF;
@@ -24,9 +24,10 @@ body {
   min-height: 100vh;
   min-height: 100dvh;
   padding: clamp(16px, 4vw, 24px) clamp(12px, 4vw, 24px);
-  /* Slightly offset and softened highlight; tuned for balance */
-  background: radial-gradient(circle at -18% -18%, rgba(94, 56, 218, 0.72), transparent 62%),
-              linear-gradient(135deg, var(--bg-dark) 0%, var(--bg-soft) 45%, var(--bg-mid) 100%);
+  /* Soft blue glow behind the content, close to the button color */
+  background: radial-gradient(circle at 50% 48%, rgba(41, 60, 214, 0.4), transparent 64%),
+              radial-gradient(circle at -10% -10%, rgba(72, 70, 214, 0.16), transparent 70%),
+              linear-gradient(135deg, var(--bg-dark) 0%, var(--bg-soft) 50%, var(--bg-mid) 100%);
   color: var(--text);
   font-family: 'Space Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   font-size: clamp(15px, 1.6vw, 17px);
